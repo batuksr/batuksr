@@ -1,45 +1,9 @@
-<a href="https://batukeser.com"><img src="assets/editor-en.svg" width="100%" alt="batuhan.ts: Batuhan Keser, full stack developer. Senior Computer Engineering student at Selçuk University, Konya. Looking for a long-term internship."></a>
+<p><a href="https://batukeser.com"><img src="editor-en.svg" width="100%" align="top" alt="batuhan.ts being typed in a code editor: Batuhan Keser, full stack developer. Senior Computer Engineering student at Selçuk University, Konya."></a></p>
 
-### `batuhan.about()`
+<p><a href="https://batukeser.com/#hakkimda"><img src="about-en.svg" width="100%" align="top" alt="Hi, I&#x27;m Batuhan. I turn ideas into working products. I build web and mobile apps. How the interface feels and how the system behind it works are both my job. In my free time I make 3D web experiences and games."></a></p>
 
-I turn ideas into working products. How the interface feels and how the system behind it works are both my job. In my free time I build 3D web experiences and games.
+<p><a href="https://batukeser.com/#projeler"><img src="projects-en.svg" width="100%" align="top" alt="projects.ts"></a><a href="https://tripyon.com"><img src="tripyon-en.svg" width="100%" align="top" alt="Tripyon: AI trip planner that maps out each day. Built the whole app on my own. Flutter, Firebase, Gemini API, Google Maps"></a><a href="https://batukeser.com/#projeler"><img src="lojman-en.svg" width="100%" align="top" alt="housingLottery: Staff housing system for Ardahan University. Applications, scoring, lottery and placement. ASP.NET Core MVC, EF Core, SQL Server"></a><a href="https://github.com/ofgurun/Fintech-134"><img src="kredi-en.svg" width="100%" align="top" alt="interaktifKredi: Online loan portal for Fintech Jam. Dashboard, application screens, payment report. .NET 8, Razor Pages, REST API"></a><a href="https://github.com/Divizyon/t1-hubit"><img src="hubit-en.svg" width="100%" align="top" alt="hubit: 3D web scene of places in Konya. Stadium, Japanese park, concert area, court. Three.js, JavaScript, GLSL"></a><a href="https://batukeser.com/#projeler"><img src="soldier-en.svg" width="100%" align="top" alt="soldierParty: Steam game I&#x27;m making with a friend. Military base, barracks, third-person camera. Unity, C#"></a></p>
 
-**I'm looking for a long-term internship where I can work on real projects with an experienced team.**
+<p><a href="https://batukeser.com/#hakkimda"><img src="skills-en.svg" width="100%" align="top" alt="mobile: Flutter, Dart; frontend: TypeScript, JavaScript, Three.js, GLSL; backend: C#, ASP.NET Core, Entity Framework, Python; database: SQL Server, Firebase; games: Unity"></a></p>
 
-### `batuhan.projects()`
-
-**[Tripyon](https://tripyon.com)** · [App Store](https://apps.apple.com/app/id6815606226)<br>
-Pick a place, dates, budget and interests, and AI plans your trip day by day. I built it on my own.<br>
-`Flutter` `Firebase` `Gemini API` `Google Maps`
-
-**Housing Lottery System** · internship at Ardahan University<br>
-A web app that handles staff housing applications, scoring, the lottery and placement.<br>
-`ASP.NET Core MVC` `EF Core` `SQL Server`
-
-**[InteraktifKredi](https://github.com/ofgurun/Fintech-134)** · Fintech Jam, team of 3<br>
-An online loan portal. I built the dashboard, the application screens and the payment history report.<br>
-`.NET 8` `Razor Pages` `REST API`
-
-**[Hubit](https://github.com/Divizyon/t1-hubit)** · Divizyon Hubit Sprint<br>
-A 3D web scene of places where young people meet in Konya. I added the stadium, the Japanese park, the concert area and the basketball court.<br>
-`Three.js` `JavaScript` `GLSL`
-
-**Soldier Party** · in development<br>
-A Steam game I'm making with a friend. I work on the military base lobby, the barracks and the third-person camera.<br>
-`Unity` `C#`
-
-### `batuhan.skills`
-
-```ts
-const skills = {
-  mobile:   ["Flutter", "Dart"],
-  frontend: ["TypeScript", "JavaScript", "Three.js", "GLSL"],
-  backend:  ["C#", "ASP.NET Core", "Entity Framework", "Python"],
-  database: ["SQL Server", "Firebase"],
-  games:    ["Unity"],
-};
-```
-
-### `batuhan.contact()`
-
-[batukeser.com](https://batukeser.com) · [LinkedIn](https://linkedin.com/in/batu-keser) · [iletisim@batukeser.com](mailto:iletisim@batukeser.com) · [Türkçe oku](README.md)
+<p><a href="https://batukeser.com/#iletisim"><img src="contact-en.svg" width="100%" align="top" alt="batuhan --contact"></a><a href="https://batukeser.com"><img src="web-en.svg" width="100%" align="top" alt="site: batukeser.com"></a><a href="https://linkedin.com/in/batu-keser"><img src="linkedin-en.svg" width="100%" align="top" alt="linkedin: linkedin.com/in/batu-keser"></a><a href="mailto:iletisim@batukeser.com"><img src="mail-en.svg" width="100%" align="top" alt="email: iletisim@batukeser.com"></a><a href="README.md"><img src="lang-en.svg" width="100%" align="top" alt="türkçe: README.md"></a></p>

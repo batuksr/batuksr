@@ -1,45 +1,9 @@
-<a href="https://batukeser.com"><img src="editor-tr.svg" width="100%" alt="batuhan.ts: Batuhan Keser, full stack geliştirici. Selçuk Üniversitesi Bilgisayar Mühendisliği 4. sınıf, Konya. Uzun dönem staj arıyor."></a>
+<p><a href="https://batukeser.com"><img src="editor-tr.svg" width="100%" align="top" alt="Kod editöründe yazılan batuhan.ts: Batuhan Keser, full stack geliştirici. Selçuk Üniversitesi Bilgisayar Mühendisliği 4. sınıf, Konya."></a></p>
 
-### `batuhan.hakkında()`
+<p><a href="https://batukeser.com/#hakkimda"><img src="about-tr.svg" width="100%" align="top" alt="Merhaba, ben Batuhan. Fikirleri çalışan ürünlere dönüştürüyorum. Web ve mobil uygulamalar geliştiriyorum. Arayüzün nasıl hissettirdiği de, arkasındaki sistemin nasıl çalıştığı da benim işim. Boş zamanlarımda 3B web deneyimleri ve oyun yapıyorum."></a></p>
 
-Fikirleri çalışan ürünlere dönüştürüyorum. Arayüzün nasıl hissettirdiği de, arkasındaki sistemin nasıl çalıştığı da benim işim. Boş zamanlarımda 3B web deneyimleri ve oyun geliştiriyorum.
+<p><a href="https://batukeser.com/#projeler"><img src="projects-tr.svg" width="100%" align="top" alt="projeler.ts"></a><a href="https://tripyon.com"><img src="tripyon-tr.svg" width="100%" align="top" alt="Tripyon: Yapay zeka ile gün gün seyahat planlayıcı. Baştan sona tek başıma geliştirdim. Flutter, Firebase, Gemini API, Google Maps"></a><a href="https://batukeser.com/#projeler"><img src="lojman-tr.svg" width="100%" align="top" alt="lojmanÇekilişi: Ardahan Üniversitesi için lojman sistemi. Başvuru, puanlama, çekiliş ve yerleşim. ASP.NET Core MVC, EF Core, SQL Server"></a><a href="https://github.com/ofgurun/Fintech-134"><img src="kredi-tr.svg" width="100%" align="top" alt="interaktifKredi: Fintech Jam için online kredi şubesi. Panel, başvuru ekranları, ödeme raporu. .NET 8, Razor Pages, REST API"></a><a href="https://github.com/Divizyon/t1-hubit"><img src="hubit-tr.svg" width="100%" align="top" alt="hubit: Konya mekânlarının 3B web sahnesi. Stadyum, Japon parkı, konser alanı, basket sahası. Three.js, JavaScript, GLSL"></a><a href="https://batukeser.com/#projeler"><img src="soldier-tr.svg" width="100%" align="top" alt="soldierParty: Bir arkadaşımla yaptığımız Steam oyunu. Askeri üs, kışla binaları, üçüncü şahıs kamera. Unity, C#"></a></p>
 
-**Deneyimli bir ekiple gerçek projelerde yer alabileceğim uzun dönem bir staj arıyorum.**
+<p><a href="https://batukeser.com/#hakkimda"><img src="skills-tr.svg" width="100%" align="top" alt="mobil: Flutter, Dart; frontend: TypeScript, JavaScript, Three.js, GLSL; backend: C#, ASP.NET Core, Entity Framework, Python; veritabanı: SQL Server, Firebase; oyun: Unity"></a></p>
 
-### `batuhan.projeler()`
-
-**[Tripyon](https://tripyon.com)** · [App Store](https://apps.apple.com/app/id6815606226)<br>
-Yeri, tarihleri, bütçeni ve ilgi alanlarını seçersin, yapay zeka gün gün rotanı çıkarır. Tek başıma geliştirdim.<br>
-`Flutter` `Firebase` `Gemini API` `Google Maps`
-
-**Lojman Çekiliş Sistemi** · Ardahan Üniversitesi stajı<br>
-Personelin lojman başvurusunu, puanlamasını, çekilişini ve yerleşimini yöneten web uygulaması.<br>
-`ASP.NET Core MVC` `EF Core` `SQL Server`
-
-**[InteraktifKredi](https://github.com/ofgurun/Fintech-134)** · Fintech Jam, 3 kişilik ekip<br>
-Online kredi şubesi. Kullanıcı panelini, başvuru ekranlarını ve ödeme geçmişi raporunu ben geliştirdim.<br>
-`.NET 8` `Razor Pages` `REST API`
-
-**[Hubit](https://github.com/Divizyon/t1-hubit)** · Divizyon Hubit Sprinti<br>
-Konya'da gençlerin buluştuğu mekânların 3B web sahnesi. Stadyumu, Japon parkını, konser alanını ve basket sahasını ben ekledim.<br>
-`Three.js` `JavaScript` `GLSL`
-
-**Soldier Party** · geliştiriliyor<br>
-Bir arkadaşımla Steam için yaptığımız oyun. Lobideki askeri üssü, kışla binalarını ve üçüncü şahıs kamerayı ben yapıyorum.<br>
-`Unity` `C#`
-
-### `batuhan.beceriler`
-
-```ts
-const beceriler = {
-  mobil:      ["Flutter", "Dart"],
-  frontend:   ["TypeScript", "JavaScript", "Three.js", "GLSL"],
-  backend:    ["C#", "ASP.NET Core", "Entity Framework", "Python"],
-  veritabanı: ["SQL Server", "Firebase"],
-  oyun:       ["Unity"],
-};
-```
-
-### `batuhan.iletişim()`
-
-[batukeser.com](https://batukeser.com) · [LinkedIn](https://linkedin.com/in/batu-keser) · [iletisim@batukeser.com](mailto:iletisim@batukeser.com) · [Read in English](README.en.md)
+<p><a href="https://batukeser.com/#iletisim"><img src="contact-tr.svg" width="100%" align="top" alt="batuhan --iletişim"></a><a href="https://batukeser.com"><img src="web-tr.svg" width="100%" align="top" alt="site: batukeser.com"></a><a href="https://linkedin.com/in/batu-keser"><img src="linkedin-tr.svg" width="100%" align="top" alt="linkedin: linkedin.com/in/batu-keser"></a><a href="mailto:iletisim@batukeser.com"><img src="mail-tr.svg" width="100%" align="top" alt="e-posta: iletisim@batukeser.com"></a><a href="README.en.md"><img src="lang-tr.svg" width="100%" align="top" alt="english: README.en.md"></a></p>
