@@ -1,4 +1,4 @@
-<a href="https://batukeser.com"><img src="assets/editor-tr.svg" width="100%" alt="batuhan.ts: Batuhan Keser, full stack geliştirici. Selçuk Üniversitesi Bilgisayar Mühendisliği 4. sınıf, Konya. Uzun dönem staj arıyor."></a>
+<a href="https://batukeser.com"><img src="editor-tr.svg" width="100%" alt="batuhan.ts: Batuhan Keser, full stack geliştirici. Selçuk Üniversitesi Bilgisayar Mühendisliği 4. sınıf, Konya. Uzun dönem staj arıyor."></a>
 
 ### `batuhan.hakkında()`
 
