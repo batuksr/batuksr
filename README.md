@@ -1,86 +1,42 @@
-<div align="center">
-  <a href="https://batuksr.github.io">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=435&lines=Hi!+I'm+Batuhan+Keser;Computer+Engineering+Student;Full+Stack+Developer+Candidate;Exploring+.NET+Core+%26+Three.js" alt="Typing SVG" />
-  </a>
-</div>
+<p>
+<a href="https://batukeser.com">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-en-still.webp">
+    <img src="assets/hero-en.webp" width="100%" alt="Batuhan Keser, full stack developer in Konya. A 3D model of my head looks across my name and lights it up.">
+  </picture>
+</a>
+</p>
 
-<div align="center">
-  <br />
-  <a href="https://batuksr.github.io">
-    <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-batuksr.github.io-blue?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/batuhankeser/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:batuksr75@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</div>
+I turn ideas into working products. How the interface feels and how the system behind it works are both my job.
 
-<br />
+I'm a senior Computer Engineering student at Selçuk University, and I'm **looking for a long-term internship** where I can work on real projects with an experienced team.
 
-<h2 align="center">⚡ About Me</h2>
+**[batukeser.com](https://batukeser.com)** · [LinkedIn](https://linkedin.com/in/batu-keser) · [iletisim@batukeser.com](mailto:iletisim@batukeser.com) · [Türkçe](README.tr.md)
 
-<div align="center">
-  <p width="600px">
-    Hello! I'm <strong>Batuhan Keser</strong>
-  </p>
-</div>
+<br>
 
+<a href="https://apps.apple.com/app/id6815606226"><img src="assets/tripyon-en.webp" width="100%" alt="Tripyon: your trip, planned day by day with AI. For iPhone and the web."></a>
 
-<br/>
+Pick a destination, dates, budget and interests, and Tripyon maps out your trip day by day. You can edit the plan on the map and keep flights, hotels and spending in one place. I built it on my own with Flutter, Firebase and Gemini.
 
-<div align="left">
-  <ul>
- I am currently a 3rd-year Computer Engineering student at Selçuk University Unlike a typical student, I don'tjust stick to the curriculum; I actively seek opportunities to improve myself by
-participating in hackathons, sprints, and real-world projects. My journey involves bridging the gap between Backend logic (ASP.NET Core) and Frontend creativity (JavaScript, Three.js). Whether it's developing a housing lottery algorithm or collaborating with a team to build 3D web experiences, I am always driven by curiosity and the desire to build useful software. I am currently looking for an internship opportunity where I can contribute my full-stack skills and learn from experienced mentors.
-  </ul>
-</div>
+**[Get it on the App Store](https://apps.apple.com/app/id6815606226)** · [Open tripyon.com](https://tripyon.com)
 
-<br />
+<br>
 
-<h2 align="center">🛠️ Languages and Tools</h2>
+<p>
+  <a href="https://batukeser.com/#projeler"><img src="assets/housing-en.svg" width="49%" alt="Housing Lottery. Internship at Ardahan University, 2025."></a>
+  <a href="https://github.com/ofgurun/Fintech-134"><img src="assets/kredi-en.svg" width="49%" alt="InteraktifKredi. Fintech Jam, team of 3, 2025."></a>
+  <a href="https://github.com/Divizyon/t1-hubit"><img src="assets/hubit-en.svg" width="49%" alt="Hubit: Konya in 3D. Divizyon Hubit Sprint, 2025."></a>
+  <a href="https://batukeser.com/#projeler"><img src="assets/soldier-en.svg" width="49%" alt="Soldier Party. Steam game, in development."></a>
+</p>
 
-<div align="center">
+- **Housing Lottery:** a web app that handles staff housing from application to scoring, lottery and placement. `ASP.NET Core MVC` `EF Core` `SQL Server`
+- **[InteraktifKredi](https://github.com/ofgurun/Fintech-134):** an online loan portal. I built the dashboard, the application screens and the payment history report. `.NET 8` `Razor Pages` `REST API`
+- **[Hubit](https://github.com/Divizyon/t1-hubit):** a 3D web scene of places where young people meet in Konya. I added the stadium, the Japanese park, the concert area and the basketball court. `Three.js` `GLSL`
+- **Soldier Party:** a game I'm making with a friend. I work on the military base lobby, the barracks and the third-person camera. `Unity` `C#`
 
-  <p><strong>Backend & Database</strong></p>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" />
-  
-  <br/><br/>
+<br>
 
-  <p><strong>Frontend & Design</strong></p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=three.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+<a href="https://batukeser.com/#hakkimda"><img src="assets/skills.svg" width="100%" alt="Technologies I use: Flutter, Firebase, TypeScript, Gemini API, C#, ASP.NET Core, SQL Server, JavaScript, Three.js, GLSL, Unity, Python."></a>
 
-  <br/><br/>
-
-  <p><strong>Tools & Version Control</strong></p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
-
-</div>
-
-<br />
-
----
-
-<div align="center">
-
-  <h3>📊 GitHub Analytics</h3>
-
-  
-  <br>
-  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=batuksr&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="Streak" />
-
-  <br><br>
-  
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=batuksr&theme=tokyonight&hide_border=true&area=true" width="100%" alt="Activity Graph" />
-
-</div>
+The head at the top is the same 3D model that follows your cursor on [my website](https://batukeser.com). Its [source code is here](https://github.com/batuksr/batuksr.github.io).
